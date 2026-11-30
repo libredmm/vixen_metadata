@@ -1,6 +1,102 @@
 [
   {
     "node": {
+      "id": "deeper:censored-thoughts",
+      "videoId": "108001",
+      "title": "Censored Thoughts",
+      "slug": "censored-thoughts",
+      "site": "deeper",
+      "expertReview": {
+        "global": 10,
+        "__typename": "VideoExpertReview"
+      },
+      "releaseDate": "2026-12-03T18:30:00.000Z",
+      "isExclusive": null,
+      "guestUserScene": false,
+      "isUpcoming": true,
+      "modelsSlugged": [
+        {
+          "name": "Ava Amira",
+          "slugged": "ava-amira",
+          "__typename": "Model"
+        },
+        {
+          "name": "Vince Karter",
+          "slugged": "vince-karter",
+          "__typename": "Model"
+        }
+      ],
+      "previews": {
+        "listing": [
+          {
+            "src": "https://cdn.deeper.com/previewvideos/108001/1795623399384/108001_BNBB8_msCjKQDxglS2H634FWjfd_H6OAmNSkGr6Qv94_362P.mp4?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZG4uZGVlcGVyLmNvbS9wcmV2aWV3dmlkZW9zLzEwODAwMS8qLypfKlAubXA0IiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MDU3MDM2fX19XX0_&Key-Pair-Id=K18SM53O8A1CFO&Signature=ZwETBw1~FT6XENMcdMqNNuhw9-Ch3OPnvMMPu6KJDhuoBnULf7de9Ye3nWSD5f6SYW6EoNUPnddK9E904DpvcJ3IO2MLb09HXrtb4vRYyL7AaF2ej61x1TZNFG0fNSXQErqBlp5TSBXzVZb7rIZD5A062ctK1s3ZOQwNlMfhHQc4hgK378Gcky6gSvko6W1IrgMwswEITRnn3Ot71AF8kZometFIm7HHIVFT9T-Y8DXo9akGV5oZStlmD2JVHzk77WfLHd7WusTSyaVeGq9O-i8cwuOGteAKeF-CRzslKlUPXkaCeh5kFUMss3YpLOAtIVxzhSbAV6eZrryd8HLvRA__",
+            "width": 320,
+            "height": 362,
+            "type": "video/mp4",
+            "__typename": "Preview"
+          },
+          {
+            "src": "https://cdn.deeper.com/previewvideos/108001/1795623399383/108001_BNBB8_msCjKQDxglS2H634FWjfd_H6OAmNSkGr6Qv94_353P.mp4?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZG4uZGVlcGVyLmNvbS9wcmV2aWV3dmlkZW9zLzEwODAwMS8qLypfKlAubXA0IiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MDU3MDM2fX19XX0_&Key-Pair-Id=K18SM53O8A1CFO&Signature=ZwETBw1~FT6XENMcdMqNNuhw9-Ch3OPnvMMPu6KJDhuoBnULf7de9Ye3nWSD5f6SYW6EoNUPnddK9E904DpvcJ3IO2MLb09HXrtb4vRYyL7AaF2ej61x1TZNFG0fNSXQErqBlp5TSBXzVZb7rIZD5A062ctK1s3ZOQwNlMfhHQc4hgK378Gcky6gSvko6W1IrgMwswEITRnn3Ot71AF8kZometFIm7HHIVFT9T-Y8DXo9akGV5oZStlmD2JVHzk77WfLHd7WusTSyaVeGq9O-i8cwuOGteAKeF-CRzslKlUPXkaCeh5kFUMss3YpLOAtIVxzhSbAV6eZrryd8HLvRA__",
+            "width": 627,
+            "height": 353,
+            "type": "video/mp4",
+            "__typename": "Preview"
+          }
+        ],
+        "__typename": "Previews"
+      },
+      "images": {
+        "listing": [
+          {
+            "src": "https://cdn.deeper.com/scene/videoimages/108001/mainPortrait/1795604492312/deeper-061126-aa-ami_320x362.jpeg",
+            "placeholder": "https://cdn.deeper.com/scene/videoimages/108001/mainPortrait/1795604492312/deeper-061126-aa-ami_29x33_q85.jpeg",
+            "width": 320,
+            "height": 362,
+            "highdpi": {
+              "double": "https://cdn.deeper.com/scene/videoimages/108001/mainPortrait/1795604492312/deeper-061126-aa-ami_640x724.jpeg",
+              "__typename": "HighdpiSrc"
+            },
+            "webp": {
+              "src": "https://cdn.deeper.com/scene/videoimages/108001/mainPortrait/1795604492312/deeper-061126-aa-ami_320x362.webp",
+              "placeholder": "https://cdn.deeper.com/scene/videoimages/108001/mainPortrait/1795604492312/deeper-061126-aa-ami_29x33_q85.webp",
+              "highdpi": {
+                "double": "https://cdn.deeper.com/scene/videoimages/108001/mainPortrait/1795604492312/deeper-061126-aa-ami_640x724.webp",
+                "__typename": "HighdpiSrc"
+              },
+              "__typename": "Image"
+            },
+            "__typename": "Image"
+          },
+          {
+            "src": "https://cdn.deeper.com/scene/videoimages/108001/mainLandscape/1795604492358/deeper-061126-aa-ami_628x352.jpeg",
+            "placeholder": "https://cdn.deeper.com/scene/videoimages/108001/mainLandscape/1795604492358/deeper-061126-aa-ami_60x34_q85.jpeg",
+            "width": 628,
+            "height": 352,
+            "highdpi": {
+              "double": "https://cdn.deeper.com/scene/videoimages/108001/mainLandscape/1795604492358/deeper-061126-aa-ami_1256x704.jpeg",
+              "__typename": "HighdpiSrc"
+            },
+            "webp": {
+              "src": "https://cdn.deeper.com/scene/videoimages/108001/mainLandscape/1795604492358/deeper-061126-aa-ami_628x352.webp",
+              "placeholder": "https://cdn.deeper.com/scene/videoimages/108001/mainLandscape/1795604492358/deeper-061126-aa-ami_60x34_q85.webp",
+              "highdpi": {
+                "double": "https://cdn.deeper.com/scene/videoimages/108001/mainLandscape/1795604492358/deeper-061126-aa-ami_1256x704.webp",
+                "__typename": "HighdpiSrc"
+              },
+              "__typename": "Image"
+            },
+            "__typename": "Image"
+          }
+        ],
+        "__typename": "Images"
+      },
+      "__typename": "Video"
+    },
+    "cursor": null,
+    "__typename": "VideoEdge"
+  },
+  {
+    "node": {
       "id": "deeper:epiphany",
       "videoId": "108000",
       "title": "Epiphany",
