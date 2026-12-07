@@ -1,6 +1,102 @@
 [
   {
     "node": {
+      "id": "deeper:breakthrough",
+      "videoId": "108003",
+      "title": "Breakthrough",
+      "slug": "breakthrough",
+      "site": "deeper",
+      "expertReview": {
+        "global": 10,
+        "__typename": "VideoExpertReview"
+      },
+      "releaseDate": "2026-12-10T18:30:00.000Z",
+      "isExclusive": null,
+      "guestUserScene": false,
+      "isUpcoming": true,
+      "modelsSlugged": [
+        {
+          "name": "Angel Youngs",
+          "slugged": "angel-youngs",
+          "__typename": "Model"
+        },
+        {
+          "name": "Chocolate Rod",
+          "slugged": "chocolate-rod",
+          "__typename": "Model"
+        }
+      ],
+      "previews": {
+        "listing": [
+          {
+            "src": "https://cdn.deeper.com/previewvideos/108003/1795519071176/108003_z7AVkYjjVkXS8wI7nwZhzIvgLEfIOlXuC1tWSUEWJ-o_362P.mp4?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZG4uZGVlcGVyLmNvbS9wcmV2aWV3dmlkZW9zLzEwODAwMy8qLypfKlAubXA0IiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NjYxMzM4fX19XX0_&Key-Pair-Id=K18SM53O8A1CFO&Signature=VxAkP6SosUlQQAxVSbMW8hpc6XEp-qgrkfRANdoqnOs6LJtgwnjrQL4h40MVXeAqcOmGRxgrnaMu3g7nkAdIW5hSeQTBBDfFr02fXp3CWk9Fu~iSnpRkBsYM3Q4JRneCiHBSB~5Dy13Hh0yGftRlkq9wceHkxCMs6Fm6Y2~a7PZhfBE~Ms-CbvhLKkMGwe0oIRPDZB42-wFQxopj1FGr1u0NfFhmBCTE303mFI7BU8OZcvKX8FYHoiAjjsiQsdwMnnckLe3AQWoq-z~qu9c9ml7I7ocNphBgDpI~K-2~OjzHSXoRR3Sdbzq~j4kktn9cWolo3bgfa1x15odp4XCVyg__",
+            "width": 320,
+            "height": 362,
+            "type": "video/mp4",
+            "__typename": "Preview"
+          },
+          {
+            "src": "https://cdn.deeper.com/previewvideos/108003/1795519071175/108003_z7AVkYjjVkXS8wI7nwZhzIvgLEfIOlXuC1tWSUEWJ-o_353P.mp4?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZG4uZGVlcGVyLmNvbS9wcmV2aWV3dmlkZW9zLzEwODAwMy8qLypfKlAubXA0IiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NjYxMzM4fX19XX0_&Key-Pair-Id=K18SM53O8A1CFO&Signature=VxAkP6SosUlQQAxVSbMW8hpc6XEp-qgrkfRANdoqnOs6LJtgwnjrQL4h40MVXeAqcOmGRxgrnaMu3g7nkAdIW5hSeQTBBDfFr02fXp3CWk9Fu~iSnpRkBsYM3Q4JRneCiHBSB~5Dy13Hh0yGftRlkq9wceHkxCMs6Fm6Y2~a7PZhfBE~Ms-CbvhLKkMGwe0oIRPDZB42-wFQxopj1FGr1u0NfFhmBCTE303mFI7BU8OZcvKX8FYHoiAjjsiQsdwMnnckLe3AQWoq-z~qu9c9ml7I7ocNphBgDpI~K-2~OjzHSXoRR3Sdbzq~j4kktn9cWolo3bgfa1x15odp4XCVyg__",
+            "width": 627,
+            "height": 353,
+            "type": "video/mp4",
+            "__typename": "Preview"
+          }
+        ],
+        "__typename": "Previews"
+      },
+      "images": {
+        "listing": [
+          {
+            "src": "https://cdn.deeper.com/scene/videoimages/108003/mainPortrait/1796222975842/deeper-breakthrough_320x362.jpeg",
+            "placeholder": "https://cdn.deeper.com/scene/videoimages/108003/mainPortrait/1796222975842/deeper-breakthrough_29x33_q85.jpeg",
+            "width": 320,
+            "height": 362,
+            "highdpi": {
+              "double": "https://cdn.deeper.com/scene/videoimages/108003/mainPortrait/1796222975842/deeper-breakthrough_640x724.jpeg",
+              "__typename": "HighdpiSrc"
+            },
+            "webp": {
+              "src": "https://cdn.deeper.com/scene/videoimages/108003/mainPortrait/1796222975842/deeper-breakthrough_320x362.webp",
+              "placeholder": "https://cdn.deeper.com/scene/videoimages/108003/mainPortrait/1796222975842/deeper-breakthrough_29x33_q85.webp",
+              "highdpi": {
+                "double": "https://cdn.deeper.com/scene/videoimages/108003/mainPortrait/1796222975842/deeper-breakthrough_640x724.webp",
+                "__typename": "HighdpiSrc"
+              },
+              "__typename": "Image"
+            },
+            "__typename": "Image"
+          },
+          {
+            "src": "https://cdn.deeper.com/scene/videoimages/108003/mainLandscape/1796222975843/deeper-breakthrough_628x352.jpeg",
+            "placeholder": "https://cdn.deeper.com/scene/videoimages/108003/mainLandscape/1796222975843/deeper-breakthrough_60x34_q85.jpeg",
+            "width": 628,
+            "height": 352,
+            "highdpi": {
+              "double": "https://cdn.deeper.com/scene/videoimages/108003/mainLandscape/1796222975843/deeper-breakthrough_1256x704.jpeg",
+              "__typename": "HighdpiSrc"
+            },
+            "webp": {
+              "src": "https://cdn.deeper.com/scene/videoimages/108003/mainLandscape/1796222975843/deeper-breakthrough_628x352.webp",
+              "placeholder": "https://cdn.deeper.com/scene/videoimages/108003/mainLandscape/1796222975843/deeper-breakthrough_60x34_q85.webp",
+              "highdpi": {
+                "double": "https://cdn.deeper.com/scene/videoimages/108003/mainLandscape/1796222975843/deeper-breakthrough_1256x704.webp",
+                "__typename": "HighdpiSrc"
+              },
+              "__typename": "Image"
+            },
+            "__typename": "Image"
+          }
+        ],
+        "__typename": "Images"
+      },
+      "__typename": "Video"
+    },
+    "cursor": null,
+    "__typename": "VideoEdge"
+  },
+  {
+    "node": {
       "id": "deeper:censored-thoughts",
       "videoId": "108001",
       "title": "Censored Thoughts",
