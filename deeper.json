@@ -97,6 +97,107 @@
   },
   {
     "node": {
+      "id": "deeper:happily-ever-after",
+      "videoId": "108002",
+      "title": "Happily Ever After",
+      "slug": "happily-ever-after",
+      "site": "deeper",
+      "expertReview": {
+        "global": 10,
+        "__typename": "VideoExpertReview"
+      },
+      "releaseDate": "2026-12-17T18:30:00.000Z",
+      "isExclusive": null,
+      "guestUserScene": false,
+      "isUpcoming": true,
+      "modelsSlugged": [
+        {
+          "name": "Lulu Chu",
+          "slugged": "lulu-chu",
+          "__typename": "Model"
+        },
+        {
+          "name": "Parker Ambrose",
+          "slugged": "parker-ambrose",
+          "__typename": "Model"
+        },
+        {
+          "name": "Victor Ray",
+          "slugged": "victor-ray",
+          "__typename": "Model"
+        }
+      ],
+      "previews": {
+        "listing": [
+          {
+            "src": "https://cdn.deeper.com/previewvideos/108002/1795012189702/108002_Wub-3xpQvTYIhWHQ6mjcNteJVVAgf2EoJHQ2ECqMIyQ_362P.mp4?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZG4uZGVlcGVyLmNvbS9wcmV2aWV3dmlkZW9zLzEwODAwMi8qLypfKlAubXA0IiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3MjY3MDM3fX19XX0_&Key-Pair-Id=K18SM53O8A1CFO&Signature=AtBEYrdsenFe573TGrxY~YeBy6T7Bw95yMq5YcdxUGqLA7UqSomWUMsbg3uqmeW7gthZXh1JG1KQLjoOrUTkmHGpKUT6DXg6VYgqgkoYV8SkydHGgZdPpO2yTisSCSIIeKU4a~uoUbHjvQSKAk~d4O44Ofwi9KB1saEunWWsON6QVdSHUTGT582vh9aPJ~v87ZAp4wr2GSclkXjPymvSO7avrd81v04cZA9~~ME9EF4nlKWNL-qamRlmDb70DbtzmxtsbuTJSnygSiOrZrEoPlDeGXhXG9GCYt5id0a4-17ebXb0nd7so4rlGPTluO~UdkEgbfZSVNtahB1pQe5Ejw__",
+            "width": 320,
+            "height": 362,
+            "type": "video/mp4",
+            "__typename": "Preview"
+          },
+          {
+            "src": "https://cdn.deeper.com/previewvideos/108002/1795012189701/108002_Wub-3xpQvTYIhWHQ6mjcNteJVVAgf2EoJHQ2ECqMIyQ_353P.mp4?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZG4uZGVlcGVyLmNvbS9wcmV2aWV3dmlkZW9zLzEwODAwMi8qLypfKlAubXA0IiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3MjY3MDM3fX19XX0_&Key-Pair-Id=K18SM53O8A1CFO&Signature=AtBEYrdsenFe573TGrxY~YeBy6T7Bw95yMq5YcdxUGqLA7UqSomWUMsbg3uqmeW7gthZXh1JG1KQLjoOrUTkmHGpKUT6DXg6VYgqgkoYV8SkydHGgZdPpO2yTisSCSIIeKU4a~uoUbHjvQSKAk~d4O44Ofwi9KB1saEunWWsON6QVdSHUTGT582vh9aPJ~v87ZAp4wr2GSclkXjPymvSO7avrd81v04cZA9~~ME9EF4nlKWNL-qamRlmDb70DbtzmxtsbuTJSnygSiOrZrEoPlDeGXhXG9GCYt5id0a4-17ebXb0nd7so4rlGPTluO~UdkEgbfZSVNtahB1pQe5Ejw__",
+            "width": 627,
+            "height": 353,
+            "type": "video/mp4",
+            "__typename": "Preview"
+          }
+        ],
+        "__typename": "Previews"
+      },
+      "images": {
+        "listing": [
+          {
+            "src": "https://cdn.deeper.com/scene/videoimages/108002/mainPortrait/1796223649712/deeper-happily-ever-after_320x362.jpeg",
+            "placeholder": "https://cdn.deeper.com/scene/videoimages/108002/mainPortrait/1796223649712/deeper-happily-ever-after_29x33_q85.jpeg",
+            "width": 320,
+            "height": 362,
+            "highdpi": {
+              "double": "https://cdn.deeper.com/scene/videoimages/108002/mainPortrait/1796223649712/deeper-happily-ever-after_640x724.jpeg",
+              "__typename": "HighdpiSrc"
+            },
+            "webp": {
+              "src": "https://cdn.deeper.com/scene/videoimages/108002/mainPortrait/1796223649712/deeper-happily-ever-after_320x362.webp",
+              "placeholder": "https://cdn.deeper.com/scene/videoimages/108002/mainPortrait/1796223649712/deeper-happily-ever-after_29x33_q85.webp",
+              "highdpi": {
+                "double": "https://cdn.deeper.com/scene/videoimages/108002/mainPortrait/1796223649712/deeper-happily-ever-after_640x724.webp",
+                "__typename": "HighdpiSrc"
+              },
+              "__typename": "Image"
+            },
+            "__typename": "Image"
+          },
+          {
+            "src": "https://cdn.deeper.com/scene/videoimages/108002/mainLandscape/1796223649710/deeper-happily-ever-after_628x352.jpeg",
+            "placeholder": "https://cdn.deeper.com/scene/videoimages/108002/mainLandscape/1796223649710/deeper-happily-ever-after_60x34_q85.jpeg",
+            "width": 628,
+            "height": 352,
+            "highdpi": {
+              "double": "https://cdn.deeper.com/scene/videoimages/108002/mainLandscape/1796223649710/deeper-happily-ever-after_1256x704.jpeg",
+              "__typename": "HighdpiSrc"
+            },
+            "webp": {
+              "src": "https://cdn.deeper.com/scene/videoimages/108002/mainLandscape/1796223649710/deeper-happily-ever-after_628x352.webp",
+              "placeholder": "https://cdn.deeper.com/scene/videoimages/108002/mainLandscape/1796223649710/deeper-happily-ever-after_60x34_q85.webp",
+              "highdpi": {
+                "double": "https://cdn.deeper.com/scene/videoimages/108002/mainLandscape/1796223649710/deeper-happily-ever-after_1256x704.webp",
+                "__typename": "HighdpiSrc"
+              },
+              "__typename": "Image"
+            },
+            "__typename": "Image"
+          }
+        ],
+        "__typename": "Images"
+      },
+      "__typename": "Video"
+    },
+    "cursor": null,
+    "__typename": "VideoEdge"
+  },
+  {
+    "node": {
       "id": "deeper:censored-thoughts",
       "videoId": "108001",
       "title": "Censored Thoughts",
