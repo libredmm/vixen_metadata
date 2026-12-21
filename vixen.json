@@ -1,6 +1,112 @@
 [
   {
     "node": {
+      "id": "vixen:the-angel-anthology-agatha-and-valentina",
+      "videoId": "108662",
+      "title": "The Angel Anthology: Agatha and Valentina",
+      "slug": "the-angel-anthology-agatha-and-valentina",
+      "site": "vixen",
+      "expertReview": {
+        "global": 10,
+        "__typename": "VideoExpertReview"
+      },
+      "releaseDate": "2026-12-23T18:30:00.000Z",
+      "isExclusive": null,
+      "guestUserScene": false,
+      "isUpcoming": true,
+      "modelsSlugged": [
+        {
+          "name": "Valentina Nappi",
+          "slugged": "valentina-nappi",
+          "__typename": "Model"
+        },
+        {
+          "name": "Agatha Vega",
+          "slugged": "agatha-vega",
+          "__typename": "Model"
+        },
+        {
+          "name": "Christian Clay",
+          "slugged": "christian-clay",
+          "__typename": "Model"
+        },
+        {
+          "name": "Alberto Blanco",
+          "slugged": "alberto-blanco",
+          "__typename": "Model"
+        }
+      ],
+      "previews": {
+        "listing": [
+          {
+            "src": "https://cdn.vixen.com/previewvideos/108662/1797606816240/108662_q9JuIWVIwC-SLqYiA0gd_FTQxaJN05dSIRWpCv3bjhQ_362P.mp4?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZG4udml4ZW4uY29tL3ByZXZpZXd2aWRlb3MvMTA4NjYyLyovKl8qUC5tcDQiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc4NzA3NzF9fX1dfQ__&Key-Pair-Id=K18SM53O8A1CFO&Signature=EhCdhu~OqmLAGcV8KEvXyI-U7djYnJC4UtzXpws-dFUQfwbf8DWte-nd77X8CQ0S8kkpW7-wRkpsL~JPiXr-nvoFEN7oa-tEbpsHGEel7nMPys9MLjyyF67FigaNpzGVUzO8Le6MRx6LDS3GvE0dV8wjcXmpt4kxgBH0FaMei98po0CAfnuBG4eaGcLCRqNykxfPM1hF1DIl1dhR8Pp-DYoV~uwR~7p~mL9nOtKphHCRG~2wTCIkr2P0-Cqe6YDxB~Dr2uHuqg31oVYPPKyA4MG3WRxyQ5TJp5wR3Jooe1f2IlHaiJH8b2a7jSNLDC9L~JMnNoDPCQ~ltpQaTI-xOw__",
+            "width": 320,
+            "height": 362,
+            "type": "video/mp4",
+            "__typename": "Preview"
+          },
+          {
+            "src": "https://cdn.vixen.com/previewvideos/108662/1797606816239/108662_q9JuIWVIwC-SLqYiA0gd_FTQxaJN05dSIRWpCv3bjhQ_353P.mp4?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZG4udml4ZW4uY29tL3ByZXZpZXd2aWRlb3MvMTA4NjYyLyovKl8qUC5tcDQiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc4NzA3NzF9fX1dfQ__&Key-Pair-Id=K18SM53O8A1CFO&Signature=EhCdhu~OqmLAGcV8KEvXyI-U7djYnJC4UtzXpws-dFUQfwbf8DWte-nd77X8CQ0S8kkpW7-wRkpsL~JPiXr-nvoFEN7oa-tEbpsHGEel7nMPys9MLjyyF67FigaNpzGVUzO8Le6MRx6LDS3GvE0dV8wjcXmpt4kxgBH0FaMei98po0CAfnuBG4eaGcLCRqNykxfPM1hF1DIl1dhR8Pp-DYoV~uwR~7p~mL9nOtKphHCRG~2wTCIkr2P0-Cqe6YDxB~Dr2uHuqg31oVYPPKyA4MG3WRxyQ5TJp5wR3Jooe1f2IlHaiJH8b2a7jSNLDC9L~JMnNoDPCQ~ltpQaTI-xOw__",
+            "width": 627,
+            "height": 353,
+            "type": "video/mp4",
+            "__typename": "Preview"
+          }
+        ],
+        "__typename": "Previews"
+      },
+      "images": {
+        "listing": [
+          {
+            "src": "https://cdn.vixen.com/scene/videoimages/108662/mainPortrait/1797417692508/vixen-090826-valena-npi_320x362.jpeg",
+            "placeholder": "https://cdn.vixen.com/scene/videoimages/108662/mainPortrait/1797417692508/vixen-090826-valena-npi_29x33_q85.jpeg",
+            "width": 320,
+            "height": 362,
+            "highdpi": {
+              "double": "https://cdn.vixen.com/scene/videoimages/108662/mainPortrait/1797417692508/vixen-090826-valena-npi_640x724.jpeg",
+              "__typename": "HighdpiSrc"
+            },
+            "webp": {
+              "src": "https://cdn.vixen.com/scene/videoimages/108662/mainPortrait/1797417692508/vixen-090826-valena-npi_320x362.webp",
+              "placeholder": "https://cdn.vixen.com/scene/videoimages/108662/mainPortrait/1797417692508/vixen-090826-valena-npi_29x33_q85.webp",
+              "highdpi": {
+                "double": "https://cdn.vixen.com/scene/videoimages/108662/mainPortrait/1797417692508/vixen-090826-valena-npi_640x724.webp",
+                "__typename": "HighdpiSrc"
+              },
+              "__typename": "Image"
+            },
+            "__typename": "Image"
+          },
+          {
+            "src": "https://cdn.vixen.com/scene/videoimages/108662/mainLandscape/1797417692552/vixen-090826-valena-npi_628x352.jpeg",
+            "placeholder": "https://cdn.vixen.com/scene/videoimages/108662/mainLandscape/1797417692552/vixen-090826-valena-npi_60x34_q85.jpeg",
+            "width": 628,
+            "height": 352,
+            "highdpi": {
+              "double": "https://cdn.vixen.com/scene/videoimages/108662/mainLandscape/1797417692552/vixen-090826-valena-npi_1256x704.jpeg",
+              "__typename": "HighdpiSrc"
+            },
+            "webp": {
+              "src": "https://cdn.vixen.com/scene/videoimages/108662/mainLandscape/1797417692552/vixen-090826-valena-npi_628x352.webp",
+              "placeholder": "https://cdn.vixen.com/scene/videoimages/108662/mainLandscape/1797417692552/vixen-090826-valena-npi_60x34_q85.webp",
+              "highdpi": {
+                "double": "https://cdn.vixen.com/scene/videoimages/108662/mainLandscape/1797417692552/vixen-090826-valena-npi_1256x704.webp",
+                "__typename": "HighdpiSrc"
+              },
+              "__typename": "Image"
+            },
+            "__typename": "Image"
+          }
+        ],
+        "__typename": "Images"
+      },
+      "__typename": "Video"
+    },
+    "cursor": null,
+    "__typename": "VideoEdge"
+  },
+  {
+    "node": {
       "id": "vixen:cute-tight-pussy-audition",
       "videoId": "108645",
       "title": "Cute Tight Pussy Audition",
