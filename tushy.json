@@ -1,6 +1,107 @@
 [
   {
     "node": {
+      "id": "tushy:red-head-celebrates-anniversary-with-dp",
+      "videoId": "108667",
+      "title": "Red Head Celebrates Anniversary With DP",
+      "slug": "red-head-celebrates-anniversary-with-dp",
+      "site": "tushy",
+      "expertReview": {
+        "global": 10,
+        "__typename": "VideoExpertReview"
+      },
+      "releaseDate": "2026-12-27T18:30:00.000Z",
+      "isExclusive": null,
+      "guestUserScene": false,
+      "isUpcoming": true,
+      "modelsSlugged": [
+        {
+          "name": "Norah Juliette",
+          "slugged": "norah-juliette",
+          "__typename": "Model"
+        },
+        {
+          "name": "Alberto Blanco",
+          "slugged": "alberto-blanco",
+          "__typename": "Model"
+        },
+        {
+          "name": "Matthew Meier",
+          "slugged": "matthew-meier",
+          "__typename": "Model"
+        }
+      ],
+      "previews": {
+        "listing": [
+          {
+            "src": "https://cdn.tushy.com/previewvideos/108667/1797503888713/108667_iVtBr1EedDHdNY6rNhYCtEjJnY0G8akpmL9Q8HuKSNs_362P.mp4?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZG4udHVzaHkuY29tL3ByZXZpZXd2aWRlb3MvMTA4NjY3LyovKl8qUC5tcDQiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTgxMjkzNjN9fX1dfQ__&Key-Pair-Id=K18SM53O8A1CFO&Signature=mezyWmkx7JarZ4OfYsnTXWwQo4u~nIBrbS~~hU9OQ0pMbgMiU80mAWBecr-PFGzyIWeTIvYe6NtWJrGoOsF~Wuci85D7xS7l3sgnTbgLDPDXW1U~UC7OYtcLO1Utyn2n3pD2noEwdSYgTEAvcP9ZU~h7l8uOiORK-bag5O8NcuHE7-6Wz~3IGZpUzvhk5DaeUCfpoby1zJlQV~F6HcrsgiLIGQWuJ1F7zzIOBAljI-wCMDdE~Mqwxml2m0d6AHE7ANzluL-aiwxe0NW7-oNaN5rf5KGMbupOI1kG2VDyBBw~FeCFO7oRiGTq81H5ekz30c-BgjEAiyLmKwA4nwiFzg__",
+            "width": 320,
+            "height": 362,
+            "type": "video/mp4",
+            "__typename": "Preview"
+          },
+          {
+            "src": "https://cdn.tushy.com/previewvideos/108667/1797503888711/108667_iVtBr1EedDHdNY6rNhYCtEjJnY0G8akpmL9Q8HuKSNs_353P.mp4?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZG4udHVzaHkuY29tL3ByZXZpZXd2aWRlb3MvMTA4NjY3LyovKl8qUC5tcDQiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTgxMjkzNjN9fX1dfQ__&Key-Pair-Id=K18SM53O8A1CFO&Signature=mezyWmkx7JarZ4OfYsnTXWwQo4u~nIBrbS~~hU9OQ0pMbgMiU80mAWBecr-PFGzyIWeTIvYe6NtWJrGoOsF~Wuci85D7xS7l3sgnTbgLDPDXW1U~UC7OYtcLO1Utyn2n3pD2noEwdSYgTEAvcP9ZU~h7l8uOiORK-bag5O8NcuHE7-6Wz~3IGZpUzvhk5DaeUCfpoby1zJlQV~F6HcrsgiLIGQWuJ1F7zzIOBAljI-wCMDdE~Mqwxml2m0d6AHE7ANzluL-aiwxe0NW7-oNaN5rf5KGMbupOI1kG2VDyBBw~FeCFO7oRiGTq81H5ekz30c-BgjEAiyLmKwA4nwiFzg__",
+            "width": 627,
+            "height": 353,
+            "type": "video/mp4",
+            "__typename": "Preview"
+          }
+        ],
+        "__typename": "Previews"
+      },
+      "images": {
+        "listing": [
+          {
+            "src": "https://cdn.tushy.com/scene/videoimages/108667/mainPortrait/1797501299928/tushy-070126-nor-julte_320x362.jpeg",
+            "placeholder": "https://cdn.tushy.com/scene/videoimages/108667/mainPortrait/1797501299928/tushy-070126-nor-julte_29x33_q85.jpeg",
+            "width": 320,
+            "height": 362,
+            "highdpi": {
+              "double": "https://cdn.tushy.com/scene/videoimages/108667/mainPortrait/1797501299928/tushy-070126-nor-julte_640x724.jpeg",
+              "__typename": "HighdpiSrc"
+            },
+            "webp": {
+              "src": "https://cdn.tushy.com/scene/videoimages/108667/mainPortrait/1797501299928/tushy-070126-nor-julte_320x362.webp",
+              "placeholder": "https://cdn.tushy.com/scene/videoimages/108667/mainPortrait/1797501299928/tushy-070126-nor-julte_29x33_q85.webp",
+              "highdpi": {
+                "double": "https://cdn.tushy.com/scene/videoimages/108667/mainPortrait/1797501299928/tushy-070126-nor-julte_640x724.webp",
+                "__typename": "HighdpiSrc"
+              },
+              "__typename": "Image"
+            },
+            "__typename": "Image"
+          },
+          {
+            "src": "https://cdn.tushy.com/scene/videoimages/108667/mainLandscape/1797501299944/tushy-070126-nor-julte_628x352.jpeg",
+            "placeholder": "https://cdn.tushy.com/scene/videoimages/108667/mainLandscape/1797501299944/tushy-070126-nor-julte_60x34_q85.jpeg",
+            "width": 628,
+            "height": 352,
+            "highdpi": {
+              "double": "https://cdn.tushy.com/scene/videoimages/108667/mainLandscape/1797501299944/tushy-070126-nor-julte_1256x704.jpeg",
+              "__typename": "HighdpiSrc"
+            },
+            "webp": {
+              "src": "https://cdn.tushy.com/scene/videoimages/108667/mainLandscape/1797501299944/tushy-070126-nor-julte_628x352.webp",
+              "placeholder": "https://cdn.tushy.com/scene/videoimages/108667/mainLandscape/1797501299944/tushy-070126-nor-julte_60x34_q85.webp",
+              "highdpi": {
+                "double": "https://cdn.tushy.com/scene/videoimages/108667/mainLandscape/1797501299944/tushy-070126-nor-julte_1256x704.webp",
+                "__typename": "HighdpiSrc"
+              },
+              "__typename": "Image"
+            },
+            "__typename": "Image"
+          }
+        ],
+        "__typename": "Images"
+      },
+      "__typename": "Video"
+    },
+    "cursor": null,
+    "__typename": "VideoEdge"
+  },
+  {
+    "node": {
       "id": "tushy:perfect-duo-all-anal-threesome",
       "videoId": "108550",
       "title": "Perfect Duo All Anal Threesome",
